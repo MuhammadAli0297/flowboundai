@@ -2832,6 +2832,15 @@ products; Flowbound is one product with capabilities, not fourteen products. Fix
   `services.map(...)` array already used correctly. **A new capability or narrative page should copy this
   `Service` shape from day one**, never `SoftwareApplication`, that type is reserved for the homepage only.
 
+### Contact email (2026-11-29)
+
+A DNS check found `flowbound.ai` has no MX records and an SPF of `v=spf1 -all`, so `hello@flowbound.ai` cannot
+receive mail (DNS is at Squarespace Domains). Until forwarding or Google Workspace is set up, every
+`mailto:` link and the visible address in `Footer.astro` and `Cta.astro` use `flowboundai@gmail.com` instead
+(the older `hello@flowbound.ai` footer-wrap note above is historical). Switch them back only after a test
+email to the domain address reaches an inbox. A real signup form (plus a `/free-pilot/` page and GA4) is the
+planned replacement for the mailto buttons, tracked in a local, untracked `seo/` folder.
+
 ## Deployment
 
 Served from `https://www.flowbound.ai` on Vercel (the bare apex `flowbound.ai` 308-redirects to it on every

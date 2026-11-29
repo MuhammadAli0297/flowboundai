@@ -236,7 +236,8 @@ why it exists, and every real bug found along the way) and
 
 - Customer Service and Quality Monitoring copy is a reasonable extrapolation from Flowbound's
   existing positioning, not confirmed product capabilities yet.
-- The pilot request buttons in the closing CTA open a plain `mailto:` link. A real form or CRM
+- The pilot request buttons in the closing CTA open a plain `mailto:` link to a Gmail inbox
+  (the domain has no mail records yet). A real form or CRM
   integration is the next step for actually capturing leads.
 
 ## License
