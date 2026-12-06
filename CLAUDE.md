@@ -32,7 +32,9 @@ Astro + TypeScript + Tailwind, static output (`output: "static"` in `astro.confi
 JS framework by default: no React or any JS framework ships on most of this site. One-off interactivity
 (mouse-glow hover effects, hero background animation) is vanilla JS/SVG in `.astro` files or
 `src/scripts/`. The homepage hero is a deliberate, scoped exception to this (real WebGL via three.js, see
-"Homepage" below); it's confirmed to only ship on `/`, not any other page. Follow that same
+"Homepage" below); it's confirmed to only ship on `/`, not any other page. **Stale as of the Bold rebuild (2026-10-11):** both
+WebGL heroes were retired for the glass-panel widget heroes, a 2026-12-06 grep of `dist/` found no page
+referencing three.js. `heroWave.ts`/`productHeroWave.ts` and the `three` dependency remain on disk, unused. Follow that same
 scoped/lazy-loaded/single-page pattern rather than defaulting to zero JS if a future page genuinely needs
 something heavier, don't add a framework or a heavy library site-wide.
 
