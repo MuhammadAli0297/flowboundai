@@ -42,7 +42,7 @@ function initSignalRelay() {
   function render() {
     const item = RELAY_ITEMS[index]
     serviceEl!.textContent = item.service
-    capEl!.textContent = `${item.cap} — ${item.readout}`
+    capEl!.textContent = `${item.cap}: ${item.readout}`
     dots.forEach((d, i) => d.classList.toggle("active", i === index))
     if (reduced) {
       fillEl!.style.transition = "none"
