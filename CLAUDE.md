@@ -1659,8 +1659,8 @@ jobTitle: post.data.authorTitle}`, and the post hero also renders a small visibl
 visible byline is a stronger E-E-A-T signal than hidden JSON-LD alone. **A new post's frontmatter needs both
 `author` and `authorTitle` set**, continuing the same round-robin rather than defaulting back to
 "Flowbound": count the existing posts in publish-date order and give the new one whichever of the three names is next
-in the cycle (post 46 went to Ryo Shibata and the cycle restarts there; with 56 posts as of 2026-11-29, the
-57th goes to Muhammad Ali).
+in the cycle (post 46 went to Ryo Shibata and the cycle restarts there; with 61 posts as of 2026-12-13, the
+62nd goes to Muhammad Hassan).
 
 **8 posts have a real hand-built SVG diagram, added 2026-10-04, fixing another P1 from the same audit.**
 Before this, all 45 posts had zero embedded images of any kind, a closed door to Google Images discovery and
@@ -1836,6 +1836,28 @@ three-month pilot; the forecasting post says Flowbound does not publish which st
 order-change post says Flowbound does not approve or edit orders by itself. **Verify by hand, not independently
 confirmed**: the 2-to-8 ground zone numbering in the zones post came from shipping-vendor blogs, not carrier
 documentation.
+
+**5 more posts added 2026-12-13**, dated 2026-12-01, 12-04, 12-07, 12-09, and 12-12 (uneven, all in the past),
+picked from a keyword test, not by instinct: 14 candidate topics were each run through a live search and
+checked against the existing 56 posts (zero mentions of GMROI, perpetual vs periodic, consignment, VMI,
+bullwhip, obsolete inventory, FEFO, or valuation methods anywhere in the catalog). No search-volume or
+difficulty data was available (no paid tool, no Search Console yet), so "difficulty" was judged from who
+dominates the results (Shopify, QuickBooks, NetSuite, ShipBob own most head terms) and the five picked were
+the ones with a wholesale or small-business angle, a worked example, and a real tie to a Flowbound
+capability: "On-Time In-Full (OTIF): How to Calculate It" (Quality Monitoring, Muhammad Ali), "Inventory
+Carrying Cost: The Formula, Explained" (Inventory Management, Ryo Shibata), "Vendor Managed Inventory vs
+Consignment Stock" (Supplier Management, Muhammad Hassan), "Minimum Order Quantity: How Wholesalers Set One"
+(Industry Insights, Muhammad Ali), and "FIFO vs FEFO for Perishable Inventory" (Inventory Management, Ryo
+Shibata). Held back as weaker fits or too crowded: perpetual vs periodic, inventory valuation, GMROI, days of
+supply, fill rate, obsolete inventory, bullwhip, wholesale markup vs margin (days of supply and fill rate are
+the best candidates for the next batch). The catalog is 61 posts across 7 categories; the next post (62nd) goes
+to Muhammad Hassan. Same script checks as every batch (0 errors, 214 pages). Accuracy notes worth repeating:
+the FEFO post says outright that Flowbound does not describe lot or expiry-date tracking; the VMI post says
+Flowbound does not run VMI or consignment programs; the OTIF post credits only Quality Monitoring's existing
+"Supplier Quality Scorecards" (defect rates and on-time-in-full); the MOQ post credits Wholesale Account
+Management's existing order-minimum tracking and does not claim it sets minimums. Benchmarks (15 to 30
+percent carrying cost, OTIF targets) are labeled as varying by source, and the FEFO post tells readers to
+confirm local rules on best-before dates.
 
 ### Data-driven pages vs. narrative pages
 

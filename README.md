@@ -15,14 +15,14 @@ the fast alternative to an SAP implementation. Live at [www.flowbound.ai](https:
 | ![Reorder page with the stock gauge widget](.github/screenshots/reorder.png) | ![Services page with the signal relay widget](.github/screenshots/services.png) |
 | **A capability page.** The hero panel is a live widget (a stock gauge draining to its reorder point), not a stock photo. | **Services.** A relay widget cycles through every real capability and its canonical readout. |
 | ![Homepage capability grid](.github/screenshots/home-c1.png) | ![Blog index with category-colored cards](.github/screenshots/blog.png) |
-| **Bento capability grid.** One featured tile, four quiet ones, a scroll-linked diagram below. | **Blog.** 56 posts, 7 categories, each with its own color identity and filterable pills. |
+| **Bento capability grid.** One featured tile, four quiet ones, a scroll-linked diagram below. | **Blog.** 61 posts, 7 categories, each with its own color identity and filterable pills. |
 
 <img src=".github/screenshots/mobile-home.png" alt="Homepage on a phone" width="260">
 
 ## At a glance
 
-- **195 statically built routes**, a homepage, a product page, seven capability pages, three narrative
-  service pages, a 56-post blog, and per-post generated share images.
+- **214 statically built routes**, a homepage, a product page, seven capability pages, three narrative
+  service pages, a 61-post blog, and per-post generated share images.
 - **Zero JavaScript framework runtime.** Every interaction is vanilla TypeScript, Canvas, SVG or CSS.
 - **14 purpose-built animated widgets**, each modeling something specific to its page (a stock gauge, a
   carrier race, a supplier hub, a pricing ladder), none reused across pages.
